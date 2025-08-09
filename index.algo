@@ -1,0 +1,28 @@
+// initialisation
+longueur = 0
+nombresdemots = 1
+nombresdevoyelles = 0
+
+//demander la saisie d'une phrase qui se termine par un point
+Afficher "Entrez une phrase termine par un point"
+lire la phrase
+
+Pour chaque caractere c dans la phrase faire longueur = longueur + 1
+
+// Sile caractere est une voyelle
+Si c est dans ('a', 'e', 'i', 'o', 'u', 'y', 'A', 'E', 'I', 'O', 'U', 'Y') alors
+nombresdevoyelles = nombresdevoyelles + 1
+FinSi
+
+// Si le caractere est un espace, cela marque un mot
+Si c = ' ' alors
+nombresdemots = nombresdemots + 1
+FinSi
+FinPour
+
+// Affichage des resultats
+Afficher " Longueur de la phase : ", longueur
+Afficher " Nombre de mots : ", nombresdemots
+Afficher " Nombre de voyelles : ", nombresdevoyelles
+
+Fin
